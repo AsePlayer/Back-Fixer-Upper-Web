@@ -1,0 +1,27 @@
+{
+  "youtubeVideoId": "lNJBwAZJJyA",
+  "discoveries": [
+    {
+      "surface": "shorts",
+      "kind": "short",
+      "order": 1
+    }
+  ],
+  "discoveryRaw": {
+    "id": "lNJBwAZJJyA",
+    "title": "Seated Lower Back Pain Exercise (INSTANT RELIEF)",
+    "playlist_channel": "SpineCare Decompression and Chiropractic Center",
+    "playlist_channel_id": "UC2lvPVVm0Mv53QK7vdnC-rw",
+    "playlist_uploader_id": "@DrRowe",
+    "thumbnail": "https://i.ytimg.com/vi/lNJBwAZJJyA/oar3.jpg?sqp=-oaymwEgCJUDEOAESFWQAgHyq4qpAw8IARUAAIhCcAHAAQbIAQE=&rs=AOn4CLAQ1rEkwt1okvuLIrecoeteHfAJag"
+  },
+  "presence": "present",
+  "cacheSchemaVersion": 1,
+  "provenance": {
+    "kind": "sanitized-extractor-cache"
+  },
+  "lastError": {
+    "at": "2026-11-29T22:41:27.981Z",
+    "message": "WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one\nWARNING: [youtube] Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)\nWARNING: [youtube] Video unavailable\nWARNING: No video formats found!\nWARNING: Requested format is not available"
+  }
+}
